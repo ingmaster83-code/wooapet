@@ -153,7 +153,7 @@ function buildCard(r, index) {
   return `
     <div class="parking-card" data-index="${index}">
       <div class="card-top">
-        <div class="card-name">${name}</div>
+        <div class="card-name">${r['id'] ? `<a href="/장소/${r['id']}.html" onclick="event.stopPropagation()">${name}</a>` : name}</div>
       </div>
       <div class="badge-row">
         <span class="badge badge-type">${icon} ${cat}</span>
